@@ -179,10 +179,4 @@ Ramaiah University of Applied Sciences
 
 LinkedIn: https://www.linkedin.com/in/aditya-tekriwal-141120294/
 
-## ⭐ Support
 
-If you find this project useful, consider giving the repository a star ⭐ on GitHub.
-
----
-
-**Disclaimer:** This project is developed for educational and research purposes. Machine learning predictions are not a guarantee of news authenticity. Users should verify important information through reliable sources.
